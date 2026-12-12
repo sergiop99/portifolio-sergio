@@ -787,3 +787,16 @@ a.cred-upwork:hover{border-color:#3ecf2a;color:var(--white)}
 .cred-gsa{border-color:rgba(245,158,11,.4)}
 .cred-gsa .cred-icon{color:var(--gold)}
 @media(max-width:600px){.hero-badges{gap:.5rem}.cred-badge{font-size:.68rem;padding:.4rem .75rem}}
+
+/* Certifications */
+.certs-section{background:var(--bg)}
+.certs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.cert-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;text-decoration:none;transition:border-color .2s,transform .2s}
+.cert-card:hover{border-color:rgba(0,229,255,.3);transform:translateY(-3px)}
+.cert-card img{display:block;width:100%;height:auto;aspect-ratio:640/437;object-fit:cover;border-bottom:1px solid var(--border)}
+.cert-body{display:flex;flex-direction:column;gap:.35rem;padding:1.3rem 1.4rem 1.5rem}
+.cert-title{font-family:var(--font-display);font-size:1.3rem;line-height:1.2;color:var(--white)}
+.cert-meta{font-size:.75rem;color:var(--muted);letter-spacing:.04em}
+.cert-verify{font-size:.75rem;font-weight:700;color:var(--accent);margin-top:.4rem}
+@media(max-width:1024px){.certs-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.certs-grid{grid-template-columns:1fr}}
