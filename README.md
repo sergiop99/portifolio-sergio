@@ -22,7 +22,7 @@ Built with plain HTML, CSS, and vanilla JavaScript — no build step required.
 - Hero with CTA
 - What I Build (service cards)
 - Case Studies (problem → solution → result)
-- Client testimonials (excerpts from 5-star Upwork reviews)
+- Client testimonials (excerpts from 5-star Upwork and Contra reviews)
 - Tech Stack
 - Experience
 - Contact form
