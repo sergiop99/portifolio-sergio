@@ -59,7 +59,7 @@ API available at `http://localhost:8000`.
 - Live site: [sergiopereyra-dev.vercel.app](https://sergiopereyra-dev.vercel.app)
 - GCGI: [galindo-consulting.vercel.app](https://galindo-consulting.vercel.app/)
 - The header books a 30-minute scoping call at https://cal.com/sergio-pereyra-fpngvk/30min. The closing CTA uses direct email.
-- GCGI team size: 14. Confirmed project range: USD 8,000–40,000.
+- GCGI team size: 14. Confirmed project range: USD 5,000–40,000.
 - First milestone within one week is a target, subject to agreed scope and dependencies.
 - For company marketing posts, use https://galindo-consulting.vercel.app/ as the destination; this site remains Sergio’s portfolio.
 
