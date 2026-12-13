@@ -800,3 +800,14 @@ a.cred-upwork:hover{border-color:#3ecf2a;color:var(--white)}
 .cert-verify{font-size:.75rem;font-weight:700;color:var(--accent);margin-top:.4rem}
 @media(max-width:1024px){.certs-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.certs-grid{grid-template-columns:1fr}}
+
+/* Testimonials */
+.testimonials-section{background:var(--surface)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.testimonial-card{display:flex;flex-direction:column;gap:1.1rem;margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:2rem}
+.testimonial-stars{font-size:.85rem;letter-spacing:.2em;color:var(--gold)}
+.testimonial-quote{font-family:var(--font-display);font-size:1.3rem;line-height:1.45;color:var(--white)}
+.testimonial-meta{display:flex;flex-direction:column;gap:.2rem;margin-top:auto;padding-top:1rem;border-top:1px solid var(--border);font-size:.75rem;color:var(--muted);letter-spacing:.04em}
+.testimonial-project{font-size:.65rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.testimonials-link{color:var(--accent);text-underline-offset:4px}
+@media(max-width:768px){.testimonials-grid{grid-template-columns:1fr}.testimonial-card{padding:1.5rem}.testimonial-quote{font-size:1.15rem}}
