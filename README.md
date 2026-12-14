@@ -7,6 +7,9 @@ Personal portfolio for Sergio Pereyra, a technical delivery leader and hands-on 
 ```
 ├── index.html          # Main portfolio page
 ├── styles.css          # All styles
+├── llms.txt            # Plain-text summary for AI assistants
+├── robots.txt          # Allows search engines and AI crawlers
+├── sitemap.xml         # Sitemap for search consoles
 └── backend/            # Contact form API
     ├── main.py         # FastAPI app
     ├── requirements.txt
@@ -71,3 +74,7 @@ Interviewiz and NextBlock narratives follow Sergio’s supplied case description
 ## November 5 follow-up
 
 The closing section combines Cal.com booking, direct email and the existing contact form under Start a Project. The duplicated CTA section is removed. Sergio confirmed his personal record of 500 delivered projects over 20 years, distinct from GCGI’s company total of more than 4,100. The hero attributes the personal record to Sergio.
+
+## AI and search readability
+
+`index.html` carries JSON-LD structured data (Person, Organization and ProfessionalService) linking Sergio's profiles. `llms.txt` summarizes the site for AI assistants, `robots.txt` lets search engines and AI crawlers (GPTBot, ClaudeBot, Google-Extended, PerplexityBot and others) in, and `sitemap.xml` is ready to submit to Google Search Console and Bing Webmaster Tools. Keep these in step when the page copy changes.
