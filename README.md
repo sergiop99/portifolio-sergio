@@ -10,6 +10,8 @@ Personal portfolio for Sergio Pereyra, a technical delivery leader and hands-on 
 ├── llms.txt            # Plain-text summary for AI assistants
 ├── robots.txt          # Allows search engines and AI crawlers
 ├── sitemap.xml         # Sitemap for search consoles
+├── services/           # One page per service (question-style headings)
+├── case-studies/       # One page per case study
 └── backend/            # Contact form API
     ├── main.py         # FastAPI app
     ├── requirements.txt

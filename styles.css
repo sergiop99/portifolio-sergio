@@ -797,3 +797,33 @@ a.cred-upwork:hover{border-color:#3ecf2a;color:var(--white)}
 /* One-line positioning under the hero headline */
 .hero-positioning{color:var(--white);font-size:1.05rem;font-weight:700;line-height:1.6;max-width:540px;margin:0 0 1rem;opacity:0;animation:slideUp 0.7s 0.3s forwards}
 @media(prefers-reduced-motion:reduce){.hero-positioning{opacity:1;transform:none}}
+
+/* Service and case study pages */
+.page-hero{position:relative;overflow:hidden;padding:10rem 5vw 4rem;max-width:1100px}
+.page-hero h1{font-size:clamp(2.6rem,4.6vw,4.2rem);max-width:950px}
+.page-crumbs{font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin-bottom:2rem}
+.page-crumbs a{color:var(--muted);text-underline-offset:4px}
+.page-crumbs a:hover{color:var(--accent)}
+.page-crumbs [aria-current]{color:var(--white)}
+.page-lead{font-size:1.1rem;line-height:1.8;color:var(--muted);max-width:640px;margin-bottom:2rem}
+.page-hero .case-outcome{max-width:480px;margin-top:0}
+.page-visit{margin-top:1rem;font-size:.85rem}
+.page-visit a{color:var(--accent);text-underline-offset:4px}
+.page-article{padding:0 5vw 5rem;max-width:860px}
+.page-image{display:block;width:100%;height:auto;border-radius:var(--radius);background:#e5e9ee;padding:22px;border:1px solid var(--border);margin-bottom:3rem}
+section.page-qa{padding:2.2rem 0;border-top:1px solid var(--border)}
+.page-qa h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:1rem}
+.page-qa p{color:var(--muted);font-size:1rem;line-height:1.85;margin-bottom:.9rem}
+.page-qa p:first-of-type{color:var(--white)}
+.page-qa a,.page-article .case-note a{color:var(--accent);text-underline-offset:4px}
+.page-article .case-stack{margin-top:1rem}
+.page-related{margin-top:3rem;padding:1.8rem 2rem;background:var(--card);border:1px solid var(--border);border-radius:var(--radius)}
+.page-related ul{list-style:none;display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem}
+.page-related a{color:var(--white);text-decoration:none;font-weight:600;font-size:.95rem}
+.page-related a:hover{color:var(--accent)}
+.page-cta{background:var(--surface);border-top:1px solid var(--border)}
+.page-cta h2{margin-bottom:3rem}
+.card-more{display:inline-block;margin-top:1.2rem;color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.04em;text-decoration:none}
+.card-more:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:768px){.page-hero{padding-top:8rem;padding-bottom:2.5rem}.page-article{padding-bottom:3rem}.page-related{padding:1.4rem}}
+@media(max-width:600px){.page-hero{padding-top:11rem}}

@@ -8,18 +8,18 @@ Credentials: Top Rated Plus on Upwork with 100% Job Success; GCGI holds a GSA Mu
 
 ## Services
 
-- Architecture & backend systems: API design, data models and backend implementation, with clear boundaries for integrations and usage.
-- SaaS, AI & mobile products: product implementation across web, AI workflows and native mobile, including subscriptions and external services.
-- Technical leadership & delivery: scope definition, codebase reviews, engineering coordination and acceptance criteria that make progress visible.
+- [Architecture & backend systems](https://sergiopereyra-dev.vercel.app/services/architecture-backend-systems/): API design, data models and backend implementation, with clear boundaries for integrations and usage.
+- [SaaS, AI & mobile products](https://sergiopereyra-dev.vercel.app/services/saas-ai-mobile-products/): product implementation across web, AI workflows and native mobile, including subscriptions and external services.
+- [Technical leadership & delivery](https://sergiopereyra-dev.vercel.app/services/technical-leadership-delivery/): fractional CTO and technical PM work: scope definition, codebase reviews, engineering coordination and acceptance criteria that make progress visible.
 
 He can usually have 6 to 8 developers from his team on a new project within a week, with the first milestone inside two weeks of kickoff.
 
 ## Case studies
 
-- [Interviewiz](https://interviewiz.com/): an AI interview preparation subscription product. He led delivery end to end, moved slow model calls to asynchronous processing, and designed subscription logic and API usage limits. 10,000+ monthly sessions within weeks of launch (sessions, not unique users).
-- [NextBlock](https://nextblock.io/): an API platform with a React dashboard, self-service API keys, usage metering, four Stripe subscription tiers, rate limiting and global routing. Launched on day 28 after an agreed smaller first release; about US$250,000 processed by the platform in its first 60 days (processing volume, not revenue).
-- Beepr, a location-based social app: moved from a Capacitor WebView prototype to React Native and Expo Bare, audited 51 Supabase Edge Functions, and built PostGIS geospatial features and background geolocation, with a zero-downtime rollout.
-- [GTA GeoGuesser](https://gta-geoguesser.com/): a game built with a Django backend and Tailwind frontend, with performance optimization and sharing built into the product.
+- [Interviewiz case study](https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/): an AI interview preparation subscription product ([interviewiz.com](https://interviewiz.com/)). He led delivery end to end, moved slow model calls to asynchronous processing, and designed subscription logic and API usage limits. 10,000+ monthly sessions within weeks of launch (sessions, not unique users).
+- [NextBlock case study](https://sergiopereyra-dev.vercel.app/case-studies/nextblock/): an API platform ([nextblock.io](https://nextblock.io/)) with a React dashboard, self-service API keys, usage metering, four Stripe subscription tiers, rate limiting and global routing. Launched on day 28 after an agreed smaller first release; about US$250,000 processed by the platform in its first 60 days (processing volume, not revenue).
+- [Beepr case study](https://sergiopereyra-dev.vercel.app/case-studies/beepr/): a location-based social app moved from a Capacitor WebView prototype to React Native and Expo Bare. He audited 51 Supabase Edge Functions and built PostGIS geospatial features, Travel Mode and background geolocation, with a zero-downtime rollout.
+- [GTA GeoGuesser case study](https://sergiopereyra-dev.vercel.app/case-studies/gta-geoguesser/): a game ([gta-geoguesser.com](https://gta-geoguesser.com/)) built with a Django backend and Tailwind frontend, with performance optimization and sharing built into the product.
 
 ## Tech stack
 

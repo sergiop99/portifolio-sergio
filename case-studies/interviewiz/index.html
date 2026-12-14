@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Interviewiz Case Study: AI SaaS Launch | Sergio Pereyra</title>
+<meta name="description" content="How Sergio Pereyra led delivery of Interviewiz, an AI interview preparation subscription product, and moved slow model calls to asynchronous processing. 10,000+ monthly sessions within weeks of launch.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/">
+<meta property="og:title" content="Interviewiz Case Study: AI SaaS Launch | Sergio Pereyra">
+<meta property="og:description" content="How Sergio Pereyra led delivery of Interviewiz, an AI interview preparation subscription product, and moved slow model calls to asynchronous processing. 10,000+ monthly sessions within weeks of launch.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/">
+<meta property="og:image" content="https://sergiopereyra-dev.vercel.app/interviewiz.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Interviewiz Case Study: AI SaaS Launch | Sergio Pereyra">
+<meta name="twitter:description" content="How Sergio Pereyra led delivery of Interviewiz, an AI interview preparation subscription product, and moved slow model calls to asynchronous processing. 10,000+ monthly sessions within weeks of launch.">
+<meta name="twitter:image" content="https://sergiopereyra-dev.vercel.app/interviewiz.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/#article",
+      "headline": "Interviewiz: an interview prep idea became a live AI subscription product",
+      "description": "How Sergio Pereyra led delivery of Interviewiz, an AI interview preparation subscription product, and moved slow model calls to asynchronous processing. 10,000+ monthly sessions within weeks of launch.",
+      "url": "https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/",
+      "mainEntityOfPage": "https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/",
+      "author": {
+        "@id": "https://sergiopereyra-dev.vercel.app/#person"
+      },
+      "publisher": {
+        "@id": "https://sergiopereyra-dev.vercel.app/#person"
+      },
+      "about": {
+        "@type": "CreativeWork",
+        "name": "Interviewiz",
+        "url": "https://interviewiz.com/"
+      },
+      "image": "https://sergiopereyra-dev.vercel.app/interviewiz.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who owned delivery on Interviewiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I led delivery end to end. I defined the product, the subscription model and the architecture, then led my team through the build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you stop slow AI model calls from blocking the interface?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Run them asynchronously. Model calls took about 20 seconds and blocked the interface, so I moved them to asynchronous processing. I also designed the subscription logic and added API usage limits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happened after launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Interviewiz reached 10,000+ monthly sessions within weeks of launch, and billing operated without reported incidents during that early launch period."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sergiopereyra-dev.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://sergiopereyra-dev.vercel.app/#case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Interviewiz",
+          "item": "https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/">Sergio <span>Pereyra</span></a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#services">What I Build</a></li>
+    <li><a href="/#case-studies">Case Studies</a></li>
+    <li><a href="/#testimonials">Client Feedback</a></li>
+    <li><a href="/#experience">Experience</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="https://cal.com/sergio-pereyra-fpngvk/30min" target="_blank" rel="noopener noreferrer" class="nav-cta">Book a 30-minute scoping call</a>
+</nav>
+
+<main id="main" class="page-main">
+<header class="page-hero">
+  <div class="hero-glow"></div>
+  <div class="page-crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#case-studies">Case Studies</a> <span aria-hidden="true">/</span> <span aria-current="page">Interviewiz</span></div>
+  <div class="section-tag">Case Study · AI &amp; SaaS</div>
+  <h1>Interviewiz: an interview prep idea <em>became a live AI subscription product.</em></h1>
+  <p class="page-lead">AI interview preparation, sold as a subscription. I led delivery end to end, from defining the product to the launch.</p>
+  <div class="case-outcome"><strong>10,000+</strong><span>monthly sessions within weeks of launch</span></div>
+  <p class="page-visit"><a href="https://interviewiz.com/" target="_blank" rel="noopener noreferrer">Visit Interviewiz ↗</a></p>
+</header>
+
+<article class="page-article">
+  <img class="page-image" src="/interviewiz.png" alt="Interviewiz AI interview preparation platform" width="1917" height="810" fetchpriority="high">
+  <section class="page-qa">
+    <h2>Who owned delivery on Interviewiz?</h2>
+    <p>I led delivery end to end. I defined the product, the subscription model and the architecture, then led my team through the build.</p>
+  </section>
+  <section class="page-qa">
+    <h2>How do you stop slow AI model calls from blocking the interface?</h2>
+    <p>Run them asynchronously. Model calls took about 20 seconds and blocked the interface, so I moved them to asynchronous processing. I also designed the subscription logic and added API usage limits.</p>
+  </section>
+  <section class="page-qa">
+    <h2>What happened after launch?</h2>
+    <p>Interviewiz reached 10,000+ monthly sessions within weeks of launch, and billing operated without reported incidents during that early launch period.</p>
+  </section>
+  <div class="case-stack"><span class="pill">OpenAI</span><span class="pill">FastAPI</span><span class="pill">Supabase</span><span class="pill">AWS</span></div>
+  <p class="case-note">These results are reported from my project experience. Sessions are not unique users.</p>
+  <aside class="page-related" aria-label="More on this work">
+    <div class="case-label">More on this work</div>
+    <ul>
+    <li><a href="/services/saas-ai-mobile-products/">SaaS, AI &amp; mobile products →</a></li>
+    <li><a href="/services/architecture-backend-systems/">Architecture &amp; backend systems →</a></li>
+    <li><a href="/case-studies/nextblock/">NextBlock case study →</a></li>
+    <li><a href="/case-studies/beepr/">Beepr case study →</a></li>
+    <li><a href="/case-studies/gta-geoguesser/">GTA GeoGuesser case study →</a></li>
+    </ul>
+  </aside>
+</article>
+
+<section class="page-cta" id="contact">
+  <div class="section-tag">Let's Work Together</div>
+  <h2>Have a product that's <em>outgrowing its MVP?</em></h2>
+  <p class="section-intro">Fixed-scope builds, delivered with my team of 14 at GCGI. Projects typically USD 5,000–40,000.</p>
+  <div class="contact-actions">
+    <a href="https://cal.com/sergio-pereyra-fpngvk/30min" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Book a 30-minute scoping call ↗</a>
+    <a href="mailto:sperey@gcgiglobal.com?subject=GCGI%20project%20inquiry" class="btn btn-ghost">Email me about your project ↗</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Sergio Pereyra — Technical Leadership & Product Delivery</span>
+  <span>From scope to release. <a href="/">Back to the home page</a></span>
+</footer>
+
+<script>
+const menu=document.querySelector('.menu-toggle');const navLinks=document.querySelector('.nav-links');
+function closeMenu(){menu.setAttribute('aria-expanded','false');navLinks.classList.remove('open');}
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));navLinks.classList.toggle('open',!open);});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeMenu();}});
+</script>
+</body>
+</html>

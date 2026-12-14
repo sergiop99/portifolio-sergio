@@ -2,6 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sergiopereyra-dev.vercel.app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/services/architecture-backend-systems/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/services/saas-ai-mobile-products/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/services/technical-leadership-delivery/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/case-studies/interviewiz/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/case-studies/nextblock/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/case-studies/beepr/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://sergiopereyra-dev.vercel.app/case-studies/gta-geoguesser/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

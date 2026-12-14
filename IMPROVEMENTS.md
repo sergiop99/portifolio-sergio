@@ -9,3 +9,4 @@ One small improvement per day. Never repeat or undo an entry below.
 - 2026-12-13: Added an SVG "SP" monogram favicon and theme-color so browser tabs and mobile toolbars show the site's branding
 - 2026-12-13: Added JSON-LD structured data, llms.txt, robots.txt and sitemap.xml so search engines and AI assistants can find and describe the site
 - 2026-12-14: Added the one-line positioning ("fractional CTO and technical PM helping startups take their MVP to scale") under the hero headline and in the meta, social, structured data and llms.txt descriptions
+- 2026-12-14: Added a page for each service and case study, with question-style headings, structured data and links from the home page, sitemap.xml and llms.txt
