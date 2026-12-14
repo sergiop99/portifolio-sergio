@@ -1,6 +1,6 @@
 # Sergio Pereyra
 
-> Sergio Pereyra helps founders take live SaaS, AI and mobile products from MVP to scale. He is partner and Delivery Director at The Galindo Consulting Group, Inc. (GCGI), with 20 years of experience, 500 project deliveries led and a team of 14 across Brazil, Paraguay and Bolivia. Projects typically run USD 5,000 to 40,000, with fixed scope and agreed milestones.
+> Sergio Pereyra, fractional CTO and technical PM helping startups take their MVP to scale, across live SaaS, AI and mobile products. He is partner and Delivery Director at The Galindo Consulting Group, Inc. (GCGI), with 20 years of experience, 500 project deliveries led and a team of 14 across Brazil, Paraguay and Bolivia. Projects typically run USD 5,000 to 40,000, with fixed scope and agreed milestones.
 
 He works with founders whose first customers are finding the cracks in a live product: he finds what's breaking, fixes it, and ships what's next. He stays involved from scope and architecture through implementation, QA and release, as the client's single point of contact. He has delivered for clients in the US, Canada, Europe, Mexico and Latin America.
 

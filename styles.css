@@ -793,3 +793,7 @@ a.cred-upwork:hover{border-color:#3ecf2a;color:var(--white)}
 .testimonial-project{font-size:.65rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
 .testimonials-link{color:var(--accent);text-underline-offset:4px}
 @media(max-width:768px){.testimonials-grid{grid-template-columns:1fr}.testimonial-card{padding:1.5rem}.testimonial-quote{font-size:1.15rem}}
+
+/* One-line positioning under the hero headline */
+.hero-positioning{color:var(--white);font-size:1.05rem;font-weight:700;line-height:1.6;max-width:540px;margin:0 0 1rem;opacity:0;animation:slideUp 0.7s 0.3s forwards}
+@media(prefers-reduced-motion:reduce){.hero-positioning{opacity:1;transform:none}}
