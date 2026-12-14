@@ -21,6 +21,11 @@ He can usually have 6 to 8 developers from his team on a new project within a we
 - [Beepr case study](https://sergiopereyra-dev.vercel.app/case-studies/beepr/): a location-based social app moved from a Capacitor WebView prototype to React Native and Expo Bare. He audited 51 Supabase Edge Functions and built PostGIS geospatial features, Travel Mode and background geolocation, with a zero-downtime rollout.
 - [GTA GeoGuesser case study](https://sergiopereyra-dev.vercel.app/case-studies/gta-geoguesser/): a game ([gta-geoguesser.com](https://gta-geoguesser.com/)) built with a Django backend and Tailwind frontend, with performance optimization and sharing built into the product.
 
+## Guides
+
+- [How much does a fractional CTO cost?](https://sergiopereyra-dev.vercel.app/guides/fractional-cto-cost/): what he charges. Fixed-scope projects of USD 5,000 to 40,000, and stalled-build rescue packages: Rescue Review $1,500 (5 days), Rescue Plan $3,500 (7 days), Rescue Plan + Delivery Lead $9,000 (21 days).
+- [Signs your MVP won't scale](https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/): the signs he checks first on a live product (unindexed queries, slow calls blocking the interface, keys in the frontend, no backups or migrations, errors nobody sees, a deploy on one laptop, WebView wrappers, no owner for scope) and what he fixes in the first week.
+
 ## Tech stack
 
 Python, Django, FastAPI, Flask, Node.js, TypeScript, React, Next.js, React Native, Tailwind CSS, PostgreSQL, PostGIS, MySQL, Supabase, Docker, REST APIs, AI APIs, Shopify.

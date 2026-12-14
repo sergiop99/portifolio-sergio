@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Signs Your MVP Won&#x27;t Scale (and What to Fix First) | Sergio Pereyra</title>
+<meta name="description" content="Your MVP works in the demo and for the first users. Here are the signs it won&#x27;t survive real customers, from unindexed queries to API keys in the frontend, and what I fix in the first week.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/">
+<meta property="og:title" content="Signs Your MVP Won&#x27;t Scale (and What to Fix First) | Sergio Pereyra">
+<meta property="og:description" content="Your MVP works in the demo and for the first users. Here are the signs it won&#x27;t survive real customers, from unindexed queries to API keys in the frontend, and what I fix in the first week.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/">
+<meta property="og:image" content="https://sergiopereyra-dev.vercel.app/sergio-portrait.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Signs Your MVP Won&#x27;t Scale (and What to Fix First) | Sergio Pereyra">
+<meta name="twitter:description" content="Your MVP works in the demo and for the first users. Here are the signs it won&#x27;t survive real customers, from unindexed queries to API keys in the frontend, and what I fix in the first week.">
+<meta name="twitter:image" content="https://sergiopereyra-dev.vercel.app/sergio-portrait.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/#article",
+      "headline": "Signs your MVP won't scale",
+      "description": "Your MVP works in the demo and for the first users. Here are the signs it won't survive real customers, from unindexed queries to API keys in the frontend, and what I fix in the first week.",
+      "url": "https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/",
+      "mainEntityOfPage": "https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "image": "https://sergiopereyra-dev.vercel.app/sergio-portrait.jpg",
+      "author": {
+        "@id": "https://sergiopereyra-dev.vercel.app/#person"
+      },
+      "publisher": {
+        "@id": "https://sergiopereyra-dev.vercel.app/#person"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you know your MVP won't scale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You usually can't tell from a demo. None of the signs below show up with ten friendly users, and all of them show up the week after launch. If two or three of them sound familiar, the product needs a week of boring fixes before it needs another feature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do your pages load whole tables and filter them in the browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That works at 4,000 rows and stops working at 40,000. I've seen an app built in two months with AI coding tools freeze for its first real user because nobody had indexed the database and every page pulled the whole table. The fix is rarely a rewrite: indexed queries and pagination on the server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do slow calls block the interface?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a user has to wait for a slow API or AI model call before the screen responds, more users will make it worse. On Interviewiz, model calls took about 20 seconds and blocked the interface, so I moved them to asynchronous processing and added API usage limits. It now runs 10,000+ sessions a month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are API keys in the frontend, and can anyone say who is allowed to see what?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Login working isn't the same as access control. If keys sit in the frontend code, or nobody can explain what each user is allowed to see, that's the first thing to fix before you put real customers on it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a backup and a history of database changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the database gets edited by hand and there are no backups, one bad change can wipe real customer data. A schema designed for the demo also won't hold 1,000 users. Backups, migrations and a schema that can grow come before new features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do errors reach a person?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If errors only go to the browser console, you find out about problems from angry customers. Error monitoring that alerts someone is cheap and takes a day to set up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the deploy depend on one laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If shipping a release means one person running steps from a README nobody else has read, you can't release safely when that person is away. A deploy script and a real staging environment fix that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is your mobile app a WebView wrapper around a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's fine for a prototype. It stops being fine when the product needs real-time behaviour or background location. Beepr started as a Capacitor WebView prototype. I audited its 51 Supabase Edge Functions first, then moved it to React Native and Expo with zero downtime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can anyone say what \"done\" means for launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If there's no written scope and nobody owns the decision on what ships now and what waits, the launch date keeps moving. On NextBlock, we agreed a smaller first release before development started and launched on day 28."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do you do in the first week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three things before adding a single feature: a security pass (keys, auth, who can see what), a data pass (backups, migrations, a schema that can grow), and a launch plan with dates the founder can hold me to. It's usually a week of work, and it saves months. If your build has stalled, my Rescue Review starts at $1,500 and takes 5 days."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sergiopereyra-dev.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Signs your MVP won't scale",
+          "item": "https://sergiopereyra-dev.vercel.app/guides/signs-mvp-wont-scale/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav>
+  <a class="nav-logo" href="/">Sergio <span>Pereyra</span></a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#services">What I Build</a></li>
+    <li><a href="/#case-studies">Case Studies</a></li>
+    <li><a href="/#testimonials">Client Feedback</a></li>
+    <li><a href="/#experience">Experience</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="https://cal.com/sergio-pereyra-fpngvk/30min" target="_blank" rel="noopener noreferrer" class="nav-cta">Book a 30-minute scoping call</a>
+</nav>
+
+<main id="main" class="page-main">
+<header class="page-hero">
+  <div class="hero-glow"></div>
+  <div class="page-crumbs" role="navigation" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>Guides</span> <span aria-hidden="true">/</span> <span aria-current="page">Signs your MVP won&#x27;t scale</span></div>
+  <div class="section-tag">Guide</div>
+  <h1>Signs your MVP won't scale, <em>and what to fix first.</em></h1>
+  <p class="page-lead">Your MVP works in the demo. It works for 10 users. The cracks show when the first real customers arrive. These are the signs I check first on a live product.</p>
+  <div class="hero-actions">
+    <a href="https://cal.com/sergio-pereyra-fpngvk/30min" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Book a 30-minute scoping call ↗</a>
+    <a href="/#case-studies" class="btn btn-ghost">See my work ↓</a>
+  </div>
+</header>
+
+<article class="page-article">
+  <section class="page-qa">
+    <h2>How do you know your MVP won&#x27;t scale?</h2>
+    <p>You usually can't tell from a demo. None of the signs below show up with ten friendly users, and all of them show up the week after launch.</p>
+    <p>If two or three of them sound familiar, the product needs a week of boring fixes before it needs another feature.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Do your pages load whole tables and filter them in the browser?</h2>
+    <p>That works at 4,000 rows and stops working at 40,000. I've seen an app built in two months with AI coding tools freeze for its first real user because nobody had indexed the database and every page pulled the whole table.</p>
+    <p>The fix is rarely a rewrite: indexed queries and pagination on the server.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Do slow calls block the interface?</h2>
+    <p>If a user has to wait for a slow API or AI model call before the screen responds, more users will make it worse. On <a href="/case-studies/interviewiz/">Interviewiz</a>, model calls took about 20 seconds and blocked the interface, so I moved them to asynchronous processing and added API usage limits. It now runs 10,000+ sessions a month.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Are API keys in the frontend, and can anyone say who is allowed to see what?</h2>
+    <p>Login working isn't the same as access control. If keys sit in the frontend code, or nobody can explain what each user is allowed to see, that's the first thing to fix before you put real customers on it.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Is there a backup and a history of database changes?</h2>
+    <p>If the database gets edited by hand and there are no backups, one bad change can wipe real customer data. A schema designed for the demo also won't hold 1,000 users. Backups, migrations and a schema that can grow come before new features.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Do errors reach a person?</h2>
+    <p>If errors only go to the browser console, you find out about problems from angry customers. Error monitoring that alerts someone is cheap and takes a day to set up.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Does the deploy depend on one laptop?</h2>
+    <p>If shipping a release means one person running steps from a README nobody else has read, you can't release safely when that person is away. A deploy script and a real staging environment fix that.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Is your mobile app a WebView wrapper around a website?</h2>
+    <p>That's fine for a prototype. It stops being fine when the product needs real-time behaviour or background location. <a href="/case-studies/beepr/">Beepr</a> started as a Capacitor WebView prototype. I audited its 51 Supabase Edge Functions first, then moved it to React Native and Expo with zero downtime.</p>
+  </section>
+  <section class="page-qa">
+    <h2>Can anyone say what &quot;done&quot; means for launch?</h2>
+    <p>If there's no written scope and nobody owns the decision on what ships now and what waits, the launch date keeps moving. On <a href="/case-studies/nextblock/">NextBlock</a>, we agreed a smaller first release before development started and launched on day 28.</p>
+  </section>
+  <section class="page-qa">
+    <h2>What do you do in the first week?</h2>
+    <p>Three things before adding a single feature: a security pass (keys, auth, who can see what), a data pass (backups, migrations, a schema that can grow), and a launch plan with dates the founder can hold me to.</p>
+    <p>It's usually a week of work, and it saves months. If your build has stalled, my <a href="/guides/fractional-cto-cost/">Rescue Review starts at $1,500</a> and takes 5 days.</p>
+  </section>
+  <aside class="page-related" aria-label="Related reading">
+    <div class="case-label">Related reading</div>
+    <ul>
+    <li><a href="/guides/fractional-cto-cost/">How much does a fractional CTO cost? →</a></li>
+    <li><a href="/services/architecture-backend-systems/">Architecture &amp; backend systems →</a></li>
+    <li><a href="/case-studies/beepr/">Beepr case study →</a></li>
+    <li><a href="/case-studies/interviewiz/">Interviewiz case study →</a></li>
+    </ul>
+  </aside>
+</article>
+
+<section class="page-cta" id="contact">
+  <div class="section-tag">Let's Work Together</div>
+  <h2>Have a product that's <em>outgrowing its MVP?</em></h2>
+  <p class="section-intro">Tell me what breaks first. Fixed-scope builds with my team of 14 at GCGI, typically USD 5,000–40,000.</p>
+  <div class="contact-actions">
+    <a href="https://cal.com/sergio-pereyra-fpngvk/30min" target="_blank" rel="noopener noreferrer" class="btn btn-cyan">Book a 30-minute scoping call ↗</a>
+    <a href="mailto:sperey@gcgiglobal.com?subject=GCGI%20project%20inquiry" class="btn btn-ghost">Email me about your project ↗</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Sergio Pereyra — Technical Leadership & Product Delivery</span>
+  <span>From scope to release. <a href="/">Back to the home page</a></span>
+</footer>
+
+<script>
+const menu=document.querySelector('.menu-toggle');const navLinks=document.querySelector('.nav-links');
+function closeMenu(){menu.setAttribute('aria-expanded','false');navLinks.classList.remove('open');}
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));navLinks.classList.toggle('open',!open);});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeMenu();}});
+</script>
+</body>
+</html>
