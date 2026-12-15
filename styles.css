@@ -825,3 +825,6 @@ section.page-qa{padding:2.2rem 0;border-top:1px solid var(--border)}
 .card-more:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:768px){.page-hero{padding-top:8rem;padding-bottom:2.5rem}.page-article{padding-bottom:3rem}.page-related{padding:1.4rem}}
 @media(max-width:600px){.page-hero{padding-top:11rem}}
+
+/* Name line inside the hero h1 (keeps the eyebrow look, makes the h1 carry the name) */
+.hero h1 .hero-name{display:flex;width:fit-content;font-family:var(--font-body);line-height:1.4;animation:none;opacity:1}
