@@ -766,8 +766,6 @@ input,textarea{font-size:1rem}button:disabled{opacity:.65;cursor:wait}
 .cred-upwork{border-color:rgba(20,168,0,.4)}
 .cred-upwork .cred-icon{color:#3ecf2a}
 a.cred-upwork:hover{border-color:#3ecf2a;color:var(--white)}
-.cred-gsa{border-color:rgba(245,158,11,.4)}
-.cred-gsa .cred-icon{color:var(--gold)}
 @media(max-width:600px){.hero-badges{gap:.5rem}.cred-badge{font-size:.68rem;padding:.4rem .75rem}}
 
 /* Certifications */
