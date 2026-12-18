@@ -13,3 +13,4 @@ One small improvement per day. Never repeat or undo an entry below.
 - 2026-12-15: Removed six unused images (location.png, products.png, welcome.png, sergio.jpeg, sergio1.jpeg, sergio2.jpeg; about 525 KB) that no page referenced
 - 2026-12-15: Removed the GSA MAS contract badge from the hero and the GSA line from llms.txt (do not add it back)
 - 2026-12-15: Put the full name "Sergio Pereyra" with "Fractional CTO" in the home page title, h1, meta and social tags, and added WebSite and ProfilePage structured data so searches for his name find this site
+- 2026-12-18: Compressed interviewiz.png from 164 KB to 54 KB (dropped the unused alpha channel and used a 256-color palette, visually identical, same 1917x810 size) so the Selected Work section and Interviewiz case study load faster
