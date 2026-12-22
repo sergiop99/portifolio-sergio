@@ -34,7 +34,7 @@ Python, Django, FastAPI, Flask, Node.js, TypeScript, React, Next.js, React Nativ
 
 - [Portfolio](https://sergiopereyra-dev.vercel.app/)
 - [Book a 30-minute scoping call](https://cal.com/sergio-pereyra-fpngvk/30min)
-- Email: sperey@gcgiglobal.com
+- Email: sergio@pereyraai.com, sperey@gcgiglobal.com
 - [LinkedIn](https://www.linkedin.com/in/sergiopereyradev/)
 - [GitHub](https://github.com/sergiop99)
 - [Upwork](https://www.upwork.com/freelancers/~01c3d3c26484fa3d2a)
