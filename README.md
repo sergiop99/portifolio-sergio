@@ -63,11 +63,11 @@ API available at `http://localhost:8000`.
 ## Links
 
 - Live site: [sergiopereyra-dev.vercel.app](https://sergiopereyra-dev.vercel.app)
-- GCGI: [galindo-consulting.vercel.app](https://galindo-consulting.vercel.app/)
+- GCGI: [galindoinc.com](https://galindoinc.com/)
 - The header books a 30-minute scoping call at https://cal.com/sergio-pereyra-fpngvk/30min. The closing CTA uses direct email.
 - GCGI team size: 14. Confirmed project range: USD 5,000–40,000.
 - First milestone within one week is a target, subject to agreed scope and dependencies.
-- For company marketing posts, use https://galindo-consulting.vercel.app/ as the destination; this site remains Sergio’s portfolio.
+- For company marketing posts, use https://galindoinc.com/ as the destination; this site remains Sergio’s portfolio.
 
 ## Content update
 
@@ -75,7 +75,7 @@ Interviewiz and NextBlock narratives follow Sergio’s supplied case description
 
 ## November 5 follow-up
 
-The closing section combines Cal.com booking, direct email and the existing contact form under Start a Project. The duplicated CTA section is removed. Sergio confirmed his personal record of 500 delivered projects over 20 years, distinct from GCGI’s company total of more than 4,100. The hero attributes the personal record to Sergio.
+The closing section combines Cal.com booking, direct email and the existing contact form under Start a Project. The duplicated CTA section is removed. Sergio’s approved personal figure (December 2026) is 600+ completed Upwork contracts, distinct from GCGI’s company total of more than 4,100. The hero attributes the personal figure to Sergio.
 
 ## AI and search readability
 
