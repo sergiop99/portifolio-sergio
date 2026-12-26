@@ -75,7 +75,7 @@ Interviewiz and NextBlock narratives follow Sergio’s supplied case description
 
 ## November 5 follow-up
 
-The closing section combines Cal.com booking, direct email and the existing contact form under Start a Project. The duplicated CTA section is removed. Sergio’s approved personal figure (December 2026) is 600+ completed Upwork contracts, distinct from GCGI’s company total of more than 4,100. The hero attributes the personal figure to Sergio.
+The closing section combines Cal.com booking, direct email and the existing contact form under Start a Project. The duplicated CTA section is removed. Sergio’s approved personal figure (December 2026) is 500+ projects delivered, distinct from GCGI’s company total of more than 4,100. The hero attributes the personal figure to Sergio.
 
 ## AI and search readability
 
